@@ -1,0 +1,10 @@
+# KiCad local state, caches and backups
+*.kicad_prl
+fp-info-cache
+*-backups/
+*.bak
+~*.lck
+
+# Local fabrication settings and generated outputs
+/fabrication-toolkit-options.json
+/production/
